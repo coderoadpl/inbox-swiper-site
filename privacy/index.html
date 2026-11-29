@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Inbox Swiper accesses, uses, stores and shares Google user data, and how to remove it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Inbox Swiper Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f8f3;
+      --card: #fff;
+      --ink: #18211d;
+      --quiet: #4f5d55;
+      --line: #dbe2d9;
+      --accent: #245449;
+      --wash: #e6efe7;
+      --warm: #f8ede2;
+      --header: #20443a;
+      --header-ink: #fff;
+      --header-quiet: #e2eee7;
+      font: 100%/1.6 system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); overflow-wrap: anywhere; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; border-radius: 3px; }
+    code { font-size: .9em; background: var(--wash); padding: .05em .3em; border-radius: 5px; }
+    .shell { width: min(100% - 32px, 940px); margin-inline: auto; }
+    .masthead { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px 22px; padding-block: 20px; }
+    .identity { display: inline-flex; align-items: center; gap: 10px; font-weight: 750; text-decoration: none; color: var(--ink); }
+    .identity svg { flex: none; }
+    .nav, .languages, .actions, .footer-links { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 20px; }
+    .nav { font-size: .9rem; }
+    [aria-current="page"] { font-weight: 750; }
+    .hero { padding: clamp(27px, 6vw, 66px); background: var(--header); color: var(--header-ink); border-radius: 26px; }
+    h1, h2, h3, p, ul, dl { margin: 0; }
+    h1, h2, h3 { line-height: 1.16; }
+    h1 { font-size: clamp(2.35rem, 6.8vw, 4.4rem); letter-spacing: -.055em; text-wrap: balance; }
+    h2 { font-size: clamp(1.55rem, 3.7vw, 2.2rem); letter-spacing: -.038em; }
+    h3 { font-size: 1.19rem; letter-spacing: -.018em; }
+    .hero p { max-width: 57ch; color: var(--header-quiet); margin-top: 16px; font-size: clamp(1rem, 2.4vw, 1.16rem); }
+    .hero p.alt { margin-top: 8px; font-size: .98rem; opacity: .86; }
+    .hero .kicker { margin: 0 0 14px; font-size: .78rem; font-weight: 730; text-transform: uppercase; letter-spacing: .11em; }
+    .languages { margin: 16px 0 24px; font-size: .93rem; }
+    .languages a { display: inline-flex; align-items: center; min-height: 44px; padding: 5px 14px; border: 1px solid var(--line); background: var(--card); border-radius: 999px; font-weight: 650; }
+    .panel { padding: clamp(20px, 5vw, 42px); background: var(--card); border: 1px solid var(--line); border-radius: 22px; scroll-margin-top: 14px; }
+    .panel + .panel { margin-top: 18px; }
+    .prose { max-width: 72ch; }
+    .prose > p, .prose > ul, .prose > dl { margin-top: .73em; }
+    .prose h3 { margin-top: 1.55em; }
+    .prose ul { padding-inline-start: 1.22em; }
+    .prose li + li { margin-top: .45em; }
+    .quiet { color: var(--quiet); }
+    .callout { background: var(--wash); border-radius: 14px; padding: 14px 16px; }
+    footer { padding-block: 22px 36px; color: var(--quiet); font-size: .9rem; }
+    .footer-links { margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <header class="shell masthead">
+    <a class="identity" href="../index.html"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true" focusable="false" fill="none"><rect width="36" height="36" rx="10" fill="#245449"/><rect x="7.5" y="10.5" width="21" height="15" rx="3" stroke="#f1f8f1" stroke-width="1.8"/><path d="m8.7 12 9.3 7 9.3-7" stroke="#f1f8f1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Inbox Swiper</a>
+    <nav class="nav" aria-label="Site"><a href="../index.html">Home</a>
+      <a href="index.html" aria-current="page">Privacy Policy</a>
+      <a href="../terms/index.html">Terms of Service</a></nav>
+  </header>
+  <main class="shell">
+    <header class="hero">
+      <p class="kicker">Inbox Swiper</p>
+      <h1>Privacy Policy</h1>
+      <p>How the app accesses, uses, stores and shares Google user data, and how to remove it.</p>
+      <p class="alt" lang="pl">Polityka prywatności: jak aplikacja korzysta z danych z Google, gdzie je przechowuje i jak je usunąć.</p>
+    </header>
+    <nav class="languages" aria-label="Languages">
+      <a href="#english" lang="en">English</a>
+      <a href="#polski" lang="pl">Polski</a>
+    </nav>
+    <section class="panel" id="english" lang="en" aria-labelledby="english-heading">
+      <div class="prose">
+        <h2 id="english-heading">English</h2>
+        <p class="quiet">Effective: <time datetime="2026-11-29">29 November 2026</time></p>
+        <p><strong>Data controller:</strong> Amazing Company sp. z o.o. · <a href="mailto:kontakt@coderoad.pl">kontakt@coderoad.pl</a></p>
+        <p class="callout">Inbox Swiper runs on your iPhone and connects to Google directly. There is no Inbox Swiper server: your mail, contacts and account data are never sent to Amazing Company, so no one at Amazing Company can read them.</p>
+
+        <h3>What the app accesses and why</h3>
+        <ul>
+          <li><strong>Google Sign-In (<code>email</code>, <code>profile</code>):</strong> your Google account ID, email address, name and profile photo, to connect your account, tell several accounts apart and show which one you are using. Google issues OAuth tokens that the app uses to make requests for each connected account.</li>
+          <li><strong>Gmail (<code>gmail.modify</code>, required):</strong> the app lists unread messages in your inbox and reads their message and thread IDs, labels, snippets and selected headers: sender, recipients, subject, date, delivery headers such as <code>Delivered-To</code>, <code>Authentication-Results</code> (to see whether Gmail verified the sender) and <code>List-Unsubscribe</code> (to recognise newsletters). It reads your Gmail address and “Send mail as” aliases to show which address a message was sent to. To show a message, it reads its body, inline images and attachments.</li>
+          <li><strong>The only change the app makes in Gmail</strong> is to the <code>UNREAD</code> label: it removes the label when you swipe right and adds it back when you undo. Swiping left keeps the message unread and normally just records your decision on the iPhone. The app does not send, draft, reply to, forward, archive, trash or delete mail, does not change other labels and does not unsubscribe you from anything. <code>gmail.modify</code> is requested because it is the narrowest Gmail permission that can remove the <code>UNREAD</code> label.</li>
+          <li><strong>Google Contacts (<code>contacts.readonly</code> and <code>contacts.other.readonly</code>, optional):</strong> if you allow them, the app reads only the email addresses and photos of your contacts and “Other contacts” through the Google People API, to show a sender’s photo when Gmail verified that sender. The match happens on your iPhone. The app never changes your contacts. You can untick these permissions on Google’s consent screen or turn off “Zdjęcia nadawców” (sender photos) in the app; Gmail keeps working without them.</li>
+          <li><strong>Badge and widget:</strong> if you turn on the icon badge (“Liczba na ikonie”) or add the widget, the app asks Gmail how many unread messages are waiting for a decision, also in the background when iOS allows it.</li>
+        </ul>
+
+        <h3>How the app uses this data</h3>
+        <p>Google user data is used only to show your unread mail, apply your decisions in Gmail, show sender and account photos, and compute your on-device summary, statistics, badge and widget. We do not sell it, use it for advertising, use it to train AI or machine-learning models, or let people read it. The app contains no analytics, advertising or crash-reporting SDK.</p>
+
+        <h3>Where data is stored</h3>
+        <ul>
+          <li><strong>iOS Keychain:</strong> the OAuth session of each connected account. A separate Keychain item, shared with the widget, holds account email addresses, account colours and message counts, but no sign-in credentials or message content.</li>
+          <li><strong>App files on the iPhone:</strong> the list of connected accounts (ID, email address, name, photo link); decisions waiting to be sent to Gmail (message IDs); decision history (message ID, sender address, name and domain, whether it was a newsletter or had an attachment, your decision and its time); progress used for statistics and streaks (daily counts, session totals); the count of messages waiting for a decision; your profile photo; an index of your contacts’ email addresses and photo links, refreshed about once a day; and sender logos.</li>
+          <li><strong>Settings</strong> are stored in the app’s iOS preferences.</li>
+          <li><strong>Memory only:</strong> message bodies, inline images and attachment thumbnails. When you open an attachment, the app writes a temporary copy for iOS Quick Look and deletes it when the preview closes or the app next starts.</li>
+        </ul>
+
+        <h3>Network connections and sharing</h3>
+        <p>For sign-in, Gmail, contacts and photos, the app connects directly to Google: <code>accounts.google.com</code>, <code>oauth2.googleapis.com</code>, <code>www.googleapis.com</code>, <code>gmail.googleapis.com</code>, <code>people.googleapis.com</code> and Google’s photo hosts on <code>googleusercontent.com</code>.</p>
+        <p>Some requests go to other servers, which receive ordinary connection data such as your IP address:</p>
+        <ul>
+          <li><strong>Sender logos.</strong> When Gmail verified a sender’s domain, and it is not a personal mailbox domain such as gmail.com, the app looks up that domain’s BIMI record in DNS and downloads the logo it points to, or the site icon from the domain’s website. These requests carry no cookies, no Google credentials and no message content.</li>
+          <li><strong>Images in messages.</strong> When the app shows an HTML message, it can load images the message links to, from the sender’s or another server, just as a mail app does. Such an image address can identify the message or recipient, so the sender may learn that the message was shown. The preview runs without JavaScript, blocks scripts, media and pop-ups, keeps no website cookies between launches and skips images that are hidden or tiny, as tracking pixels usually are.</li>
+        </ul>
+        <p>Only when you choose to: opening a message in Gmail passes it to the Gmail app or <code>mail.google.com</code>; tapping a link opens it in your browser or the matching app; you can share a session summary card through the iOS share sheet; and you can copy a diagnostics report, which contains account email addresses, message counts and technical details of Gmail responses, to the clipboard. Nothing is sent to us.</p>
+        <p>Apart from the above, Google user data is not shared with or transferred to anyone.</p>
+        <p>Inbox Swiper’s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the <a href="https://developers.google.com/terms/api-services-user-data-policy#limited-use">Limited Use requirements</a>.</p>
+
+        <h3>Disconnecting and deleting data</h3>
+        <ul>
+          <li><strong>Sign out of one account:</strong> in the app, open the account menu, choose “Zarządzaj kontami” (Manage accounts) and tap “Wyloguj z tego telefonu” (Sign out from this phone). This deletes that account’s OAuth session, its entry in the account list, its profile photo, its contact-photo index and its sender-photo setting, and removes its decisions from the combined stack. The account’s own decision history, progress and decisions not yet sent to Gmail stay on the iPhone and are used again if you reconnect the account. Sender logos are shared by all accounts and stay cached.</li>
+          <li><strong>Revoke Google access:</strong> signing out does not revoke the permission you gave. Go to <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, choose Inbox Swiper and remove its access.</li>
+          <li><strong>Delete everything on the iPhone:</strong> delete the app (“Delete App”, not “Offload App”, which keeps its data). Sign out first, because iOS may keep Keychain items after an app is deleted.</li>
+        </ul>
+        <p>None of these steps deletes mail from Gmail or undoes read-status changes already made there.</p>
+
+        <h3>Your rights</h3>
+        <p>Because Amazing Company does not receive your data, we hold no copy of it to give you, correct or erase; the steps above put that in your hands. You can still write to us with any privacy question or request, and you have the right to lodge a complaint with a data protection authority, in Poland the President of the Personal Data Protection Office (Prezes UODO).</p>
+
+        <h3>Children, changes and contact</h3>
+        <p>Inbox Swiper is not directed at children. If this policy changes, we will publish the new version here with a new effective date. Contact: <a href="mailto:kontakt@coderoad.pl">kontakt@coderoad.pl</a>.</p>
+      </div>
+    </section>
+    <section class="panel" id="polski" lang="pl" aria-labelledby="polski-heading">
+      <div class="prose">
+        <h2 id="polski-heading">Polski</h2>
+        <p class="quiet">Obowiązuje od: <time datetime="2026-11-29">29 listopada 2026 r.</time></p>
+        <p><strong>Administrator danych:</strong> Amazing Company sp. z o.o. · <a href="mailto:kontakt@coderoad.pl">kontakt@coderoad.pl</a></p>
+        <p class="callout">Inbox Swiper działa na Twoim iPhonie i łączy się z Google bezpośrednio. Nie ma serwera Inbox Swiper: Twoja poczta, kontakty i dane konta nigdy nie trafiają do Amazing Company, więc nikt w Amazing Company nie może ich przeczytać.</p>
+
+        <h3>Do czego aplikacja ma dostęp i po co</h3>
+        <ul>
+          <li><strong>Logowanie przez Google (<code>email</code>, <code>profile</code>):</strong> identyfikator konta Google, adres e-mail, imię i nazwisko oraz zdjęcie profilowe. Służą do podłączenia konta, rozróżniania kilku kont i pokazania, którego właśnie używasz. Google wydaje tokeny OAuth, którymi aplikacja uwierzytelnia zapytania dla każdego podłączonego konta.</li>
+          <li><strong>Gmail (<code>gmail.modify</code>, wymagane):</strong> aplikacja pobiera listę nieprzeczytanych wiadomości z odebranych oraz ich identyfikatory wiadomości i wątków, etykiety, fragmenty i wybrane nagłówki: nadawcę, odbiorców, temat, datę, nagłówki doręczenia, np. <code>Delivered-To</code>, <code>Authentication-Results</code> (czy Gmail zweryfikował nadawcę) i <code>List-Unsubscribe</code> (rozpoznawanie newsletterów). Odczytuje Twój adres Gmail i aliasy „Wyślij jako”, żeby pokazać, na który adres przyszła wiadomość. Żeby pokazać wiadomość, pobiera jej treść, osadzone obrazy i załączniki.</li>
+          <li><strong>Jedyna zmiana, jaką aplikacja wprowadza w Gmailu,</strong> dotyczy etykiety <code>UNREAD</code>: aplikacja zdejmuje ją, gdy przesuniesz kartę w prawo, i przywraca, gdy cofniesz decyzję. Przesunięcie w lewo zostawia wiadomość nieprzeczytaną i zwykle tylko zapisuje Twoją decyzję na iPhonie. Aplikacja nie wysyła poczty, nie tworzy wersji roboczych, nie odpowiada, nie przekazuje dalej, nie archiwizuje, nie przenosi do kosza ani nie usuwa wiadomości, nie zmienia innych etykiet i nie wypisuje Cię z żadnych list. Prosi o <code>gmail.modify</code>, bo to najwęższe uprawnienie Gmaila, które pozwala zdjąć etykietę <code>UNREAD</code>.</li>
+          <li><strong>Kontakty Google (<code>contacts.readonly</code> i <code>contacts.other.readonly</code>, opcjonalne):</strong> jeśli na to pozwolisz, aplikacja odczytuje przez Google People API wyłącznie adresy e-mail i zdjęcia Twoich kontaktów oraz „Innych kontaktów”, żeby pokazać zdjęcie nadawcy, którego zweryfikował Gmail. Dopasowanie odbywa się na Twoim iPhonie. Aplikacja nigdy nie zmienia kontaktów. Możesz odznaczyć te uprawnienia na ekranie zgody Google albo wyłączyć w aplikacji „Zdjęcia nadawców”; Gmail działa bez nich.</li>
+          <li><strong>Liczba na ikonie i widżet:</strong> jeśli włączysz „Liczbę na ikonie” albo dodasz widżet, aplikacja pyta Gmaila, ile nieprzeczytanych wiadomości czeka na decyzję, także w tle, gdy iOS na to pozwala.</li>
+        </ul>
+
+        <h3>Jak aplikacja wykorzystuje te dane</h3>
+        <p>Dane użytkownika Google służą wyłącznie do pokazania nieprzeczytanej poczty, zastosowania Twoich decyzji w Gmailu, pokazania zdjęć nadawców i kont oraz policzenia na urządzeniu podsumowania, statystyk, liczby na ikonie i widżetu. Nie sprzedajemy ich, nie używamy do reklam ani do trenowania modeli AI lub uczenia maszynowego i nie dajemy ich do czytania ludziom. Aplikacja nie zawiera pakietów SDK do analityki, reklam ani raportowania awarii.</p>
+
+        <h3>Gdzie przechowywane są dane</h3>
+        <ul>
+          <li><strong>Pęk kluczy iOS:</strong> sesja OAuth każdego podłączonego konta. Osobny element pęku kluczy, współdzielony z widżetem, zawiera adresy e-mail kont, ich kolory i liczby wiadomości, ale nie dane logowania ani treść wiadomości.</li>
+          <li><strong>Pliki aplikacji na iPhonie:</strong> lista podłączonych kont (identyfikator, adres e-mail, imię i nazwisko, link do zdjęcia); decyzje czekające na wysłanie do Gmaila (identyfikatory wiadomości); historia decyzji (identyfikator wiadomości, adres, nazwa i domena nadawcy, informacja, czy był to newsletter i czy miał załącznik, Twoja decyzja i jej czas); postęp na potrzeby statystyk i serii (liczby z poszczególnych dni, podsumowania sesji); liczba wiadomości czekających na decyzję; Twoje zdjęcie profilowe; indeks adresów e-mail Twoich kontaktów i linków do ich zdjęć, odświeżany mniej więcej raz dziennie; logo nadawców.</li>
+          <li><strong>Ustawienia</strong> są zapisywane w preferencjach aplikacji w iOS.</li>
+          <li><strong>Tylko w pamięci operacyjnej:</strong> treść wiadomości, osadzone obrazy i miniatury załączników. Gdy otworzysz załącznik, aplikacja zapisuje jego tymczasową kopię dla podglądu iOS (Quick Look) i usuwa ją po zamknięciu podglądu albo przy następnym uruchomieniu.</li>
+        </ul>
+
+        <h3>Połączenia sieciowe i udostępnianie</h3>
+        <p>Na potrzeby logowania, Gmaila, kontaktów i zdjęć aplikacja łączy się bezpośrednio z Google: <code>accounts.google.com</code>, <code>oauth2.googleapis.com</code>, <code>www.googleapis.com</code>, <code>gmail.googleapis.com</code>, <code>people.googleapis.com</code> i serwerami zdjęć Google w domenie <code>googleusercontent.com</code>.</p>
+        <p>Część zapytań trafia do innych serwerów, które otrzymują zwykłe dane połączenia, np. Twój adres IP:</p>
+        <ul>
+          <li><strong>Logo nadawców.</strong> Gdy Gmail zweryfikował domenę nadawcy i nie jest to domena prywatnych skrzynek, taka jak gmail.com, aplikacja sprawdza w DNS rekord BIMI tej domeny i pobiera wskazane w nim logo albo ikonę ze strony internetowej domeny. Te zapytania nie zawierają plików cookie, danych logowania Google ani treści wiadomości.</li>
+          <li><strong>Obrazy w wiadomościach.</strong> Gdy aplikacja pokazuje wiadomość HTML, może pobrać obrazy, do których ta wiadomość odsyła, z serwera nadawcy lub innego, tak jak robi to program pocztowy. Adres takiego obrazu może identyfikować wiadomość albo odbiorcę, więc nadawca może się dowiedzieć, że wiadomość została wyświetlona. Podgląd działa bez JavaScriptu, blokuje skrypty, multimedia i wyskakujące okna, nie zachowuje plików cookie stron między uruchomieniami i pomija obrazy ukryte lub bardzo małe, jakimi zwykle są piksele śledzące.</li>
+        </ul>
+        <p>Tylko z Twojej inicjatywy: otwarcie wiadomości w Gmailu przekazuje ją do aplikacji Gmail albo do <code>mail.google.com</code>; dotknięcie linku otwiera go w przeglądarce lub odpowiedniej aplikacji; możesz udostępnić kartę z podsumowaniem sesji przez systemowe menu udostępniania; możesz skopiować do schowka raport diagnostyczny, który zawiera adresy e-mail kont, liczby wiadomości i szczegóły techniczne odpowiedzi Gmaila. Nic z tego nie trafia do nas.</p>
+        <p>Poza opisanymi wyżej przypadkami dane użytkownika Google nie są nikomu udostępniane ani przekazywane.</p>
+        <p>Wykorzystywanie przez Inbox Swiper informacji otrzymanych z interfejsów API Google i ich przekazywanie do innych aplikacji odbywa się zgodnie z <a href="https://developers.google.com/terms/api-services-user-data-policy">Zasadami dotyczącymi danych użytkownika w usługach Google API</a> (Google API Services User Data Policy), w tym z <a href="https://developers.google.com/terms/api-services-user-data-policy#limited-use">wymogami ograniczonego użytkowania</a> (Limited Use).</p>
+
+        <h3>Odłączenie konta i usunięcie danych</h3>
+        <ul>
+          <li><strong>Wylogowanie jednego konta:</strong> w aplikacji otwórz menu kont, wybierz „Zarządzaj kontami” i dotknij „Wyloguj z tego telefonu”. Aplikacja usuwa wtedy sesję OAuth tego konta, jego wpis na liście kont, zdjęcie profilowe, indeks zdjęć kontaktów i ustawienie zdjęć nadawców, a także jego decyzje ze wspólnej talii. Własna historia decyzji konta, postęp i decyzje jeszcze niewysłane do Gmaila zostają na iPhonie i wrócą do użytku, jeśli ponownie podłączysz konto. Logo nadawców są wspólne dla wszystkich kont i zostają w pamięci podręcznej.</li>
+          <li><strong>Cofnięcie dostępu w Google:</strong> wylogowanie nie cofa udzielonego uprawnienia. Wejdź na <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, wybierz Inbox Swiper i usuń jego dostęp.</li>
+          <li><strong>Usunięcie wszystkiego z iPhone’a:</strong> usuń aplikację („Usuń aplikację”, a nie „Odinstaluj aplikację”, które zachowuje jej dane). Najpierw się wyloguj, bo iOS może zachować elementy pęku kluczy po usunięciu aplikacji.</li>
+        </ul>
+        <p>Żaden z tych kroków nie usuwa poczty z Gmaila ani nie cofa zmian stanu przeczytania, które już tam zaszły.</p>
+
+        <h3>Twoje prawa</h3>
+        <p>Amazing Company nie otrzymuje Twoich danych, więc nie mamy ich kopii, którą moglibyśmy Ci wydać, poprawić lub usunąć; opisane wyżej kroki dają Ci nad nimi pełną kontrolę. Możesz jednak napisać do nas z każdym pytaniem lub wnioskiem dotyczącym prywatności. Masz też prawo wnieść skargę do organu ochrony danych, w Polsce do Prezesa Urzędu Ochrony Danych Osobowych (UODO).</p>
+
+        <h3>Dzieci, zmiany i kontakt</h3>
+        <p>Inbox Swiper nie jest przeznaczony dla dzieci. Jeśli ta polityka się zmieni, opublikujemy tutaj nową wersję z nową datą obowiązywania. Kontakt: <a href="mailto:kontakt@coderoad.pl">kontakt@coderoad.pl</a>.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="shell">
+    <p>Amazing Company sp. z o.o. · <a href="mailto:kontakt@coderoad.pl">kontakt@coderoad.pl</a></p>
+    <p class="footer-links"><a href="../index.html">Inbox Swiper</a><a href="../terms/index.html">Terms of Service / Warunki korzystania</a></p>
+  </footer>
+</body>
+</html>
